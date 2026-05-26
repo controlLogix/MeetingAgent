@@ -1,0 +1,11 @@
+faster-whisper==1.0.3
+soundcard==0.4.3
+numpy<2
+PyQt6==6.7.1
+ollama==0.3.3
+PyYAML==6.0.2
+keyboard==0.13.5
+requests>=2.31
+pywin32>=311
+nvidia-cudnn-cu12
+nvidia-cublas-cu12

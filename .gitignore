@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Build/dist
+build/
+dist/
+*.egg-info/
+
+# Caches & local app state
+cache/
+transcripts/
+crash.log
+launch.log
+stdout.log
+stderr.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / local overrides
+*.local.yaml
+.env
+.env.*
+
+# OneNote / pywin32 generated
+gen_py/
